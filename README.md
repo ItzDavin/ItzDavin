@@ -91,21 +91,7 @@ A personal website documenting my profile, programming skills and development jo
 
 ---
 
-## 📊 IV. PERFORMANCE RECORD
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=0D0D0F&title_color=D9A441&text_color=E5D5C0&icon_color=B22222&hide_border=true" width="95%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=0D0D0F&title_color=D9A441&text_color=E5D5C0&hide_border=true" width="95%" />
-
-</div>
-
----
-
-## 🩸 V. FINAL RECORD
+## 🩸 IV. FINAL RECORD
 
 <div align="center">
 
