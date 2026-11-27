@@ -1,73 +1,118 @@
 
 <div align="center">
 
-# Hi, I'm Davin 👋
+# ⚜️ DAVIN'S ARCHIVE
 
-### Aspiring Software Engineer | Web Developer
+### `ASPIRING SOFTWARE ENGINEER`
 
-*Turning ideas into projects, one line of code at a time.*
+**Welcome to my archive.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+*Every project is a journey. Every line of code is a new discovery.*
+
+<img src="YOUR_BANNER_URL" width="100%" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=8B0000&style=flat-square&label=ARCHIVE+VISITORS)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 🕯️ I. PERSONNEL RECORD
 
-Hello! I'm **Davin**, a vocational high school student
-interested in programming and software development.
+> **Name:** Davin  
+> **Classification:** Student Developer  
+> **Affiliation:** SMK XI TKJ-2  
+> **Location:** Indonesia  
+> **Objective:** Software Engineer
 
-- 🎓 Studying Computer and Network Engineering (TKJ)
-- 💻 Interested in Web Development
-- 🌱 Currently learning HTML, CSS, JavaScript and PHP
-- 🗄️ Exploring databases and application development
-- 🎯 My goal is to become a Software Engineer
+Hello! I'm **Davin**, a student interested in programming, software development, and technology.
 
----
+Currently exploring different programming languages and building projects to improve my development skills.
 
-## 🛠️ Technologies & Tools
-
-**Languages**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-
-**Tools & Database**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+- ⚙️ Learning Web Development
+- 🗄️ Exploring Database Management
+- 💻 Practicing Application Development
+- 📚 Constantly learning new technologies
+- 🎯 Working towards becoming a Software Engineer
 
 ---
 
-## 📂 Featured Projects
+## ⚔️ II. EQUIPMENT & TECHNOLOGIES
 
-### 🌐 Personal Portfolio
-My personal website showcasing my profile, skills and projects.
-
-### 📚 Library Management System
-A simple application for managing books, members and borrowing records.
-
-### 🗃️ Database Projects
-Database design and CRUD applications created while learning programming.
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
----
+*My current development equipment.*
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-*Keep learning. Keep building. Keep improving.*
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+---
+
+## 📁 III. PROJECT ARCHIVES
+
+*Selected records of my development journey.*
+
+<details>
+<summary>01 — 🌏 NusaJelajah</summary>
+
+A tourism platform showcasing Indonesian destinations and travel experiences.
+
+**Category:** Web Development
+
+</details>
+
+<details>
+<summary>02 — 📚 Perpustakaan Digital</summary>
+
+A digital library management system for organizing books, authors, categories and users.
+
+**Category:** Database & Application Development
+
+</details>
+
+<details>
+<summary>03 — 💻 Personal Portfolio</summary>
+
+A personal website documenting my profile, programming skills and development journey.
+
+**Category:** Frontend Development
+
+</details>
+
+---
+
+## 📊 IV. PERFORMANCE RECORD
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=0D0D0F&title_color=D9A441&text_color=E5D5C0&icon_color=B22222&hide_border=true" width="95%" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=0D0D0F&title_color=D9A441&text_color=E5D5C0&hide_border=true" width="95%" />
+
+</div>
+
+---
+
+## 🩸 V. FINAL RECORD
+
+<div align="center">
+
+### **THE JOURNEY CONTINUES.**
+
+*Learn. Create. Improve. Repeat.*
+
+⚜️ **THANK YOU FOR VISITING MY ARCHIVE.** ⚜️
 
 </div>
