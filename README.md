@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30&height=220&section=header&text=Davin%20Johasna%20Cung&fontSize=55&fontColor=FFD700&animation=fadeIn&fontAlignY=38&desc=Trailblazer%20%7C%20Student%20Developer%20%7C%20Astral%20Express&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30&height=220&section=header&text=Davin%20Johasna%20Cung&fontSize=55&fontColor=FFD700&animation=fadeIn&fontAlignY=38&%20%7C%20Student%20Developer%20%7C%&descAlignY=58&descSize=18" width="100%"/>
 
 <!-- TYPING -->
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=700&lines=Hi+there%2C+Trailblazer.;Welcome+aboard+the+Astral+Express.;May+this+journey+lead+us+starward." alt="Typing SVG" />
