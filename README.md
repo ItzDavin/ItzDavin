@@ -46,20 +46,6 @@ I'm a student developer who loves turning ideas into real, usable web apps — f
 
 ---
 
-### 📂 Featured Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **NusaJelajah** | Local tourism platform — destination catalog, booking, itinerary generator & budget calculator | HTML, CSS, JS, PHP, MySQL |
-| **Aplikasi Perpustakaan** | Library app — book borrowing & member management | Python, SQLite, Tkinter |
-| **Perpus - C#** | Library system with login/register & member management | C#, MySQL |
-| **Sistem Koperasi Sekolah** | School cooperative info system — product CRUD & admin roles | PHP, MySQL |
-| **Sistem Administrasi Sekolah** | School admin system — 10 tables: user, jurusan, kelas, siswa, orangtua | PHP, MySQL |
-
-
-
----
-
 ### 📫 Connect With Me
 
 <div align="center">
