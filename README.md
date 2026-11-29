@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,10,20&height=200&section=header&text=Davin%20Johasna%20Cung&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Student%20Developer%20%7C%20Building%20Things%20for%20the%20Web&descAlignY=58&descSize=17" width="100%"/>
 
 <!-- TYPING -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Davin.;I+build+web+apps+and+school+systems.;Welcome+to+my+ Repositories." alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Davin.;I+build+web+apps+and+school+systems.;Welcome+to+my+【repositories】." alt="Typing SVG" />
 
 <br>
 
@@ -46,16 +46,17 @@ I'm a student developer who loves turning ideas into real, usable web apps — f
 
 ---
 
-### 📊 【entity-GitHub¦canonical_name=GitHub】 Stats
+### 📂 Featured Projects
 
-<div align="center">
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| **NusaJelajah** | Local tourism platform — destination catalog, booking, itinerary generator & budget calculator | HTML, CSS, JS, PHP, MySQL |
+| **Aplikasi Perpustakaan** | Library app — book borrowing & member management | Python, SQLite, Tkinter |
+| **Perpus - C#** | Library system with login/register & member management | C#, MySQL |
+| **Sistem Koperasi Sekolah** | School cooperative info system — product CRUD & admin roles | PHP, MySQL |
+| **Sistem Administrasi Sekolah** | School admin system — 10 tables: user, jurusan, kelas, siswa, orangtua | PHP, MySQL |
 
-<img src="https://github-readme-stats.vercel.app/api?username=ItzDavin&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=FFFFFF&icon_color=58A6FF" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItzDavin&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=FFFFFF" width="48%" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ItzDavin&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="70%" />
-
-</div>
 
 ---
 
