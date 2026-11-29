@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,10,20&height=200&section=header&text=Davin%20Johasna%20Cung&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Student%20Developer%20%7C%20Building%20Things%20for%20the%20Web&descAlignY=58&descSize=17" width="100%"/>
 
 <!-- TYPING -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Davin.;I+build+web+apps+and+school+systems.;Welcome+to+my+【entity-GitHub¦canonical_name=GitHub】." alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Davin.;I+build+web+apps+and+school+systems.;Welcome+to+my+ Repositories." alt="Typing SVG" />
 
 <br>
 
